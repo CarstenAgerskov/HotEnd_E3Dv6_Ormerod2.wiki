@@ -1,4 +1,4 @@
-<img src="images/OpenSCADModelComplete.jpg" width="300" align="right">
+<img src="images/OpenSCADModelComplete.jpg" width="300" align="right"/>
 
 ## E3D-v6 on Ormerod 2
 
