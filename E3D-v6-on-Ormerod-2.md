@@ -1,7 +1,5 @@
 <img src="images/OpenSCADModelComplete.jpg" width="300" align="right">
 
-## E3D-v6 on Ormerod 2
-
 This wiki page describes how I mounted a E3D-v6 HotEnd on my Ormerod 2 printer. References to the model files for the mount are included.
 The description cover a E3D-v6 mount and a cooling fan for cooling the print, but it is possible to edit the OpenSCAD model files to remove the cooling fan duct fitting, or change it. 
 The hot end cooling fan and duct supplied by E3D is always used. Assembly and re-configuration of printer software are explained.
