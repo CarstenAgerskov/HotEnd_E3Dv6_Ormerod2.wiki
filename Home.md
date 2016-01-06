@@ -1,2 +1,1 @@
-<img src="images/IMG_20151222_185251.jpg" width="300" align="right">
-<img src="images/OpenSCADModelComplete.jpg" width="300" align="right">
+[Go to the E3D-v6 on Ormerod 2 Documentation ](https://github.com/CarstenAgerskov/HotEnd_E3Dv6_Ormerod2/wiki/E3D-v6-on-Ormerod-2)
